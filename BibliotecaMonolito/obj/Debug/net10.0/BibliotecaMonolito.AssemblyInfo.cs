@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BibliotecaMonolito")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e88ca1fa778ca7f85c11d5ad0625df701a62578a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93c25f32650a6e99b9ad381aaf297e6492b28141")]
 [assembly: System.Reflection.AssemblyProductAttribute("BibliotecaMonolito")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BibliotecaMonolito")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
