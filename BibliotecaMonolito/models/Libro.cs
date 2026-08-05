@@ -1,3 +1,5 @@
+using BibliotecaMonolito.Models;
+
 namespace bibliotecaMonolito.Models
 {
     public class Libro
@@ -6,6 +8,6 @@ namespace bibliotecaMonolito.Models
         public string Titulo { get; set; } = string.Empty;
         public string AnioPublicacion { get; set; } = string.Empty;
         public int AutorId { get; set; }
-        public Autor Autor { get; set; } = new();
+        public Autor? Autor { get; set; } = new();
     }
 }
